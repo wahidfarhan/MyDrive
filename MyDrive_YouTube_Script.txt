@@ -1,0 +1,57 @@
+🎬 YOUTUBE SCRIPT: MYDRIVE v2.0 - YOUR PRIVATE CLOUD REVOLUTION 🎬
+
+[SCENE 1: THE HOOK]
+(Visual: Quick cinematic shots of the MyDrive Dashboard, a file being uploaded with a smooth progress bar, and a phone screen showing the mobile view.)
+
+HOST: "Tired of paying monthly fees for cloud storage? Worried about big tech companies snooping through your personal files? Today, I’m showing you how to take back control. This is MyDrive v2.0—a premium, self-hosted personal cloud storage platform that looks better than Google Drive and is built like a fortress. Let’s dive in."
+
+[SCENE 2: THE UI TOUR]
+(Visual: Screen recording of the login and then the main dashboard.)
+
+HOST: "First impressions matter. MyDrive features a stunning dark-mode interface with glassmorphism effects and super-smooth micro-animations. It’s not just a file list; it’s a full experience. You can switch instantly between a structured List View and a visual Grid View for your photos and videos."
+
+(Visual: Hovering over the sidebar and clicking the 'Usage' dashboard.)
+
+HOST: "Check out the interactive dashboard. It gives you a visual breakdown of your storage by category—Images, Videos, Documents—all at a glance. And yes, it’s 100% responsive. On mobile, you get a premium bottom navigation bar and a custom Floating Action Button, making it feel like a native app on your phone."
+
+[SCENE 3: POWERFUL FILE MANAGEMENT]
+(Visual: Dragging a folder into the browser.)
+
+HOST: "Managing files is effortless. MyDrive supports intelligent drag-and-drop uploads with real-time cumulative progress bars. But here’s the killer feature: Folder Upload. You can drop an entire directory structure, and MyDrive will recreate every subfolder perfectly on the server."
+
+(Visual: Selecting multiple files and showing the bulk actions dock at the bottom.)
+
+HOST: "Need to handle hundreds of files? Use the Bulk Actions dock. Select multiple items to download them as a ZIP, move them to the trash, or create a single share link for an entire gallery."
+
+[SCENE 4: NEXT-GEN SHARING]
+(Visual: Opening the Share Modal for a file.)
+
+HOST: "Sharing is where MyDrive really shines. When you generate a link, you’re not just getting a random URL. You can:
+1. Password-protect your files.
+2. Set links to expire after a certain number of hours or days.
+3. And even set a view limit—once the file is downloaded 5 times, the link revokes itself automatically."
+
+(Visual: Typing a custom slug like 'my-vacation'.)
+
+HOST: "You can even create Custom Slugs for clean, readable links. And for mobile users? Just scan the auto-generated QR code, and you’re in."
+
+[SCENE 5: PRODUCTION-READY SECURITY]
+(Visual: Cinematic close-ups of the 'Danger Zone' in Settings and the Activity Log.)
+
+HOST: "Security isn't an afterthought here. MyDrive is production-ready. It features:
+- Brute-force protection that locks out intruders.
+- Two-step OTP recovery via email so you never lose your account.
+- And a GDPR-compliant 'Danger Zone.' If you ever want to leave, one click wipes your entire account and physically deletes every single file from the server. No traces left."
+
+[SCENE 6: THE TECH STACK]
+(Visual: Quick shot of the code or file structure.)
+
+HOST: "For the developers out there—this is built using a clean stack of PHP and SQLite. No bloated frameworks. It’s fast, lightweight, and easy to deploy on any hosting provider."
+
+[SCENE 7: CONCLUSION & CTA]
+(Visual: Host on camera or a final shot of the MyDrive logo.)
+
+HOST: "MyDrive v2.0 is the perfect blend of aesthetics, performance, and privacy. If you’re ready to host your own cloud, all the details and source code info are in the description below. If you enjoyed this walkthrough, smash that like button, subscribe for more dev projects, and I’ll see you in the next one."
+
+[FADE TO BLACK]
+[TEXT ON SCREEN: MyDrive v2.0 - Developed with ❤️ by CodingVerse]

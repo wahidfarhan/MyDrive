@@ -1,0 +1,66 @@
+📱 SOCIAL MEDIA POSTS: MYDRIVE v2.0 📱
+
+------------------------------------------------------------------
+🔵 OPTION 1: FACEBOOK / LINKEDIN (The Professional Choice)
+------------------------------------------------------------------
+🚀 Tired of monthly cloud storage subscriptions? Say hello to MyDrive v2.0! 📂✨
+
+I just finished building MyDrive—a premium, self-hosted personal cloud storage platform that gives YOU total control over your data. No more paying for space, no more privacy concerns.
+
+Key Features:
+✅ Stunning Dark Mode UI with Glassmorphism.
+✅ Folder Upload support (Maintains directory structure).
+✅ Advanced Sharing: Password protection, expiry dates, and view limits.
+✅ Bulk Actions: Download ZIPs or share entire galleries in seconds.
+✅ Production-Ready Security: Brute-force protection & OTP recovery.
+✅ 100% Responsive: Looks and feels like a native app on your phone!
+
+Whether you're a developer or just someone who wants a private vault for their files, MyDrive is built to perform.
+
+Check out the demo here: [LINK]
+#CloudStorage #SelfHosted #PHP #WebDev #Privacy #CodingVerse #MyDrive
+
+------------------------------------------------------------------
+📸 OPTION 2: INSTAGRAM (The Aesthetic/Creative Choice)
+------------------------------------------------------------------
+Your Drive. Your Rules. 🌌✨
+
+Say goodbye to monthly fees and hello to MyDrive v2.0! 🚀 We've completely redesigned the personal cloud experience with:
+
+🎨 Ultra-premium Dark Theme
+⚡ Lightning-fast uploads with live progress
+🔐 Fortress-level security (OTP & Brute-force protection)
+📱 Flawless mobile experience with FAB navigation
+🔗 Next-gen sharing with custom slugs & QR codes
+
+Stop renting space. Start owning your data. 🛠️💻
+
+Link in bio! 🔗
+#WebDesign #UIUX #CloudDrive #ProgrammerLife #PersonalCloud #DarkMode #TechInnovation #MyDrive
+
+------------------------------------------------------------------
+🐦 OPTION 3: TWITTER / X (The Short & Punchy Choice)
+------------------------------------------------------------------
+🚀 Just launched MyDrive v2.0! 📂
+
+A premium, self-hosted personal cloud that actually looks good. 💎
+
+🔹 Glassmorphism Dark UI
+🔹 Smart Folder Uploads
+🔹 Password Protected Shares
+🔹 Auto-Expiring Links
+🔹 Brute-force & OTP Security
+🔹 100% Responsive
+
+Ditch the subscriptions. Own your files. 🛠️💻
+
+[LINK]
+
+#WebDev #PHP #Cloud #OpenSource #Privacy #Coding
+
+------------------------------------------------------------------
+🔥 SHORT CAPTIONS (For TikTok/Reels/Shorts)
+------------------------------------------------------------------
+1. "The cloud storage Google doesn't want you to know about... 🤫 #MyDrive"
+2. "Build your own private vault in minutes! 🔐✨ #Tech #WebDev"
+3. "Self-hosted cloud that looks like a dream. 🌌📂 #Coding #Design"

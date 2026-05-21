@@ -1,0 +1,32 @@
+RewriteEngine On
+
+# Route /f/slug to share.php?slug=slug
+RewriteRule ^f/([^/]+)/?$ share.php?slug=$1 [L,QSA]
+
+# Route /s/token to share.php?token=token
+RewriteRule ^s/([^/]+)/?$ share.php?token=$1 [L,QSA]
+
+# Protect database file
+<Files "*.db">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Increase upload limits (for Apache + mod_php)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 512M
+    php_value post_max_size 512M
+    php_value memory_limit 1024M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes

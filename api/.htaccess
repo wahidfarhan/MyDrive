@@ -1,0 +1,13 @@
+Options -Indexes
+
+# Protect against direct access to include files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Prevent viewing of sensitive files
+<FilesMatch "\.(db|sqlite|log|ini|json|sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

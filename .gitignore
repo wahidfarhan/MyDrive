@@ -1,0 +1,11 @@
+# Ignore SQLite database
+database.db
+
+# Ignore user uploaded files
+storage/
+
+# Ignore PHP error logs
+logs/
+api/logs/
+php_errors.log
+*.log

@@ -1,0 +1,54 @@
+==================================================================
+        🚀 MYDRIVE v2.0 - THE ULTIMATE PERSONAL CLOUD STORAGE 🚀
+==================================================================
+
+MyDrive is a high-performance, secure, and premium personal cloud storage platform built from the ground up to give you total control over your data. Designed with a stunning dark-mode aesthetic and packed with enterprise-grade security features.
+
+------------------------------------------------------------------
+✨ CORE UI/UX FEATURES
+------------------------------------------------------------------
+● Premium Aesthetics: Modern dark theme with glassmorphism effects and smooth micro-animations.
+● Dual Layouts: Switch instantly between a structured List View and a visual Grid View.
+● Mobile First: Fully responsive design with a dedicated bottom navigation bar and an intuitive Floating Action Button (FAB).
+● Real-time Feedback: Integrated Toast notification system for uploads, errors, and success states.
+● Interactive Dashboard: Visual storage breakdown by category (Images, Videos, Documents, etc.).
+
+------------------------------------------------------------------
+📂 ADVANCED FILE MANAGEMENT
+------------------------------------------------------------------
+● Intelligent Uploads: Drag-and-drop support with real-time cumulative progress bars.
+● Folder Upload: Effortlessly upload entire directory structures while maintaining folder nesting.
+● Bulk Operations: Select multiple items to Download as ZIP, Move to Trash, or Share in bulk.
+● Organization: Star your most important files as "Favorites" or use the Trash Bin for safety.
+● Personalization: Rename files and folders, add custom tags, and set folder colors for better organization.
+
+------------------------------------------------------------------
+🔗 NEXT-GEN SHARING SYSTEM
+------------------------------------------------------------------
+● Secure Links: Generate public share links with optional password protection.
+● Auto-Expiry: Set links to expire after a certain time (hours/days) or after a specific number of views/downloads.
+● Custom Slugs: Create clean, readable URLs (e.g., /f/my-vacation-photos) instead of random tokens.
+● Bulk Galleries: Share multiple images at once via a single link—perfect for sharing photo albums with friends.
+● Instant Access: Built-in QR Code generator for quick sharing to mobile devices.
+
+------------------------------------------------------------------
+🛡️ SECURITY & PRIVACY (PRODUCTION READY)
+------------------------------------------------------------------
+● Anti-Hacking: Built-in Brute-force protection that locks accounts after failed attempts.
+● Account Recovery: Secure 2-Step OTP (One-Time Password) system via email for password resets.
+● Abuse Prevention: Strict rate limiting on sensitive actions like password changes.
+● Path Security: Advanced sanitization to prevent path traversal and unauthorized file access.
+● Data Sovereignty: A "Danger Zone" feature allowing users to permanently wipe their entire account and all physical files from the server instantly.
+
+------------------------------------------------------------------
+💻 TECHNICAL STACK
+------------------------------------------------------------------
+● Frontend: Vanilla JavaScript (ES6+), HTML5, and pure CSS3 (No bulky frameworks).
+● Backend: Optimized PHP 8.x logic for fast request handling.
+● Database: SQLite3 for portable, zero-configuration data management.
+● Mailing: PHPMailer integration for secure SMTP notifications.
+
+------------------------------------------------------------------
+DEVELOPED WITH ❤️ BY CODINGVERSE
+"Your data, your drive, your rules."
+==================================================================
